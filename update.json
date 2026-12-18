@@ -1,0 +1,8 @@
+{
+  "latest": "1.2.0",
+  "minSupport": "1.0.0",
+  "url": "https://xxx/update.zip",
+  "notes": "修复bug",
+  "force": false,
+  "sha256": "xxxx"
+}
